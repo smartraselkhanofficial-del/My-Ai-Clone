@@ -1,0 +1,6 @@
+{
+  "name": "হেই স্মার্ট - MY AI CLONE",
+  "description": "Personal AI Assistant with Gemini, voice commands, phone control, social media tools, and memory in Bengali & English",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
